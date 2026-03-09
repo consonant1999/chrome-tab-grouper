@@ -1,12 +1,12 @@
 {
   "extName": {
-    "message": "分頁整理器 - Tab Grouper"
+    "message": "TabBreeze"
   },
   "extDescription": {
-    "message": "自動分組、搜尋 Chrome 分頁"
+    "message": "分頁整理？輕而易舉。自動依網域分組、網址列搜尋。零數據收集，完全離線。"
   },
   "title": {
-    "message": "分頁整理器"
+    "message": "TabBreeze"
   },
   "btnGroup": {
     "message": "整理全部分頁"
@@ -203,7 +203,7 @@
     "message": "確定？"
   },
   "onboardingWelcome": {
-    "message": "歡迎使用分頁整理器！"
+    "message": "歡迎使用 TabBreeze！"
   },
   "onboardingPreview": {
     "message": "你的 $COUNT$ 個分頁可以整理成 $GROUPS$ 個群組：",
@@ -232,7 +232,7 @@
     "message": "知道了"
   },
   "onboardingEmpty": {
-    "message": "Tab Grouper 會在你瀏覽時自動整理分頁。"
+    "message": "TabBreeze 會在你瀏覽時自動整理分頁。"
   },
   "hintTryIt": {
     "message": "試試看！"

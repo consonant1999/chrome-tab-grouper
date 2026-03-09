@@ -1,12 +1,12 @@
-# Privacy Policy / 隱私政策
+# TabBreeze — Privacy Policy / 隱私政策
 
-**Last updated / 最後更新: 2026-03-07**
+**Last updated / 最後更新: 2026-03-09**
 
 ---
 
 ## English
 
-**Tab Grouper** is a Chrome extension that organizes your browser tabs into groups.
+**TabBreeze** is a Chrome extension that organizes your browser tabs into groups.
 
 ### Data Collection
 
@@ -40,13 +40,13 @@ This extension complies with the [Chrome Web Store User Data Policy](https://dev
 
 ### Contact
 
-If you have questions about this privacy policy, please open an issue on our [GitHub repository](https://github.com/jasonsu/chrome-tab-grouper).
+If you have questions about this privacy policy, please open an issue on our [GitHub repository](https://github.com/consonant1999/tabbreeze).
 
 ---
 
 ## 繁體中文
 
-**分頁整理器** 是一個用來整理瀏覽器分頁的 Chrome 擴充功能。
+**TabBreeze** 是一個用來整理瀏覽器分頁的 Chrome 擴充功能。
 
 ### 資料收集
 
@@ -80,4 +80,4 @@ If you have questions about this privacy policy, please open an issue on our [Gi
 
 ### 聯絡方式
 
-如對本隱私政策有任何疑問，請在 [GitHub 儲存庫](https://github.com/jasonsu/chrome-tab-grouper) 開啟 issue。
+如對本隱私政策有任何疑問，請在 [GitHub 儲存庫](https://github.com/consonant1999/tabbreeze) 開啟 issue。

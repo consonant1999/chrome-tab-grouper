@@ -1,12 +1,12 @@
 {
   "extName": {
-    "message": "Tab Grouper"
+    "message": "TabBreeze"
   },
   "extDescription": {
-    "message": "Auto-group & search Chrome tabs"
+    "message": "Organizing tabs? It's a breeze. Auto-groups by domain, searches via address bar. Zero data collection, 100% offline."
   },
   "title": {
-    "message": "Tab Grouper"
+    "message": "TabBreeze"
   },
   "btnGroup": {
     "message": "Group All Tabs"
@@ -203,7 +203,7 @@
     "message": "Sure?"
   },
   "onboardingWelcome": {
-    "message": "Welcome to Tab Grouper!"
+    "message": "Welcome to TabBreeze!"
   },
   "onboardingPreview": {
     "message": "Your $COUNT$ tabs \u2192 $GROUPS$ groups:",
@@ -232,7 +232,7 @@
     "message": "Got it"
   },
   "onboardingEmpty": {
-    "message": "Tab Grouper will auto-organize as you browse."
+    "message": "TabBreeze will auto-organize as you browse."
   },
   "hintTryIt": {
     "message": "Try it!"

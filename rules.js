@@ -100,6 +100,29 @@ function resolveRuleName(rule) {
   return rule.id;
 }
 
+// ── Domain Map for O(1) lookup ──
+
+let _domainMap = null;
+
+function buildDomainMap(rules) {
+  const map = new Map();
+  for (const rule of rules) {
+    if (!rule.enabled) continue;
+    for (const domain of rule.domains) {
+      // Store each domain → first matching rule (priority by rule order)
+      if (!map.has(domain)) {
+        map.set(domain, rule);
+      }
+    }
+  }
+  return map;
+}
+
+function getDomainMap(rules) {
+  if (!_domainMap) _domainMap = buildDomainMap(rules);
+  return _domainMap;
+}
+
 export function matchTabToRule(url, rules) {
   let hostname;
   try {
@@ -108,18 +131,23 @@ export function matchTabToRule(url, rules) {
     return null;
   }
 
-  for (const rule of rules) {
-    if (!rule.enabled) continue;
-    for (const domain of rule.domains) {
-      if (domain === 'localhost') {
-        if (hostname === 'localhost' || hostname === '127.0.0.1' || hostname === '0.0.0.0') {
-          return rule;
-        }
-      } else if (hostname === domain || hostname.endsWith('.' + domain)) {
-        return rule;
-      }
-    }
+  const domainMap = getDomainMap(rules);
+
+  // Handle localhost specially
+  if (hostname === 'localhost' || hostname === '127.0.0.1' || hostname === '0.0.0.0') {
+    return domainMap.get('localhost') || null;
   }
+
+  // Walk up the hostname: "docs.google.com" → "google.com" → "com"
+  let h = hostname;
+  while (h) {
+    const rule = domainMap.get(h);
+    if (rule) return rule;
+    const dot = h.indexOf('.');
+    if (dot === -1) break;
+    h = h.slice(dot + 1);
+  }
+
   return null;
 }
 
@@ -148,7 +176,10 @@ export async function getAllRules() {
   return _cachedRules;
 }
 
-export function invalidateRulesCache() { _cachedRules = null; }
+export function invalidateRulesCache() {
+  _cachedRules = null;
+  _domainMap = null;
+}
 
 export async function getGroupOrder() {
   const rules = await getAllRules();

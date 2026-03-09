@@ -193,6 +193,7 @@ async function groupAllTabs(windowId, prefetchedRules, prefetchedGroupOther) {
       chrome.tabGroups.query({ windowId }),
     ]);
     const groupByTitle = new Map(existingGroups.map(g => [g.title, g.id]));
+    const groupById = new Map(existingGroups.map(g => [g.id, g]));
 
     // Classify tabs into buckets
     const buckets = new Map(); // name → { rule, tabIds }
@@ -220,7 +221,7 @@ async function groupAllTabs(windowId, prefetchedRules, prefetchedGroupOther) {
         const existingId = groupByTitle.get(name);
         if (existingId) {
           await retry(() => chrome.tabs.group({ tabIds, groupId: existingId }), `add:${name}`);
-          const existingGroup = existingGroups.find(g => g.id === existingId);
+          const existingGroup = groupById.get(existingId);
           if (!existingGroup || existingGroup.color !== rule.color) {
             await retry(() => chrome.tabGroups.update(existingId, { color: rule.color }), `recolor:${name}`);
           }
@@ -332,13 +333,25 @@ async function getGlobalStats() {
 // ── Omnibox: tab search ──
 
 chrome.omnibox.onInputStarted.addListener(() => {
+  _omniboxTabsCache = null; // Fresh cache for new search session
   chrome.omnibox.setDefaultSuggestion({ description: msg('omniboxHint') });
 });
+
+// ── Omnibox tab cache (200ms TTL to avoid querying all tabs on every keystroke) ──
+
+let _omniboxTabsCache = null;
+let _omniboxTabsCacheTime = 0;
+const OMNIBOX_CACHE_TTL = 200;
 
 chrome.omnibox.onInputChanged.addListener(async (text, suggest) => {
   if (!text.trim()) return suggest([]);
   const query = text.toLowerCase();
-  const tabs = await chrome.tabs.query({});
+  const now = Date.now();
+  if (!_omniboxTabsCache || now - _omniboxTabsCacheTime > OMNIBOX_CACHE_TTL) {
+    _omniboxTabsCache = await chrome.tabs.query({});
+    _omniboxTabsCacheTime = now;
+  }
+  const tabs = _omniboxTabsCache;
   const noTitle = msg('noTitle');
   const matches = tabs
     .filter(t => {
