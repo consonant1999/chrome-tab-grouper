@@ -1,0 +1,264 @@
+{
+  "extName": {
+    "message": "Tab Grouper"
+  },
+  "extDescription": {
+    "message": "Auto-group & search Chrome tabs"
+  },
+  "title": {
+    "message": "Tab Grouper"
+  },
+  "btnGroup": {
+    "message": "Group All Tabs"
+  },
+  "btnGroupAllWindows": {
+    "message": "Group All Windows"
+  },
+  "linkCollapse": {
+    "message": "Collapse"
+  },
+  "linkUngroup": {
+    "message": "Ungroup"
+  },
+  "linkUngroupAllWindows": {
+    "message": "Ungroup All Windows"
+  },
+  "labelSettings": {
+    "message": "Settings"
+  },
+  "toggleAuto": {
+    "message": "Auto-group new tabs"
+  },
+  "toggleCollapse": {
+    "message": "Auto-collapse other groups"
+  },
+  "toggleOther": {
+    "message": "Group unmatched as \"Other\""
+  },
+  "labelRules": {
+    "message": "Grouping Rules"
+  },
+  "placeholderDomain": {
+    "message": "e.g. example.com"
+  },
+  "placeholderName": {
+    "message": "Group name"
+  },
+  "btnAdd": {
+    "message": "Add"
+  },
+  "hintOmniboxPrefix": {
+    "message": "Type "
+  },
+  "hintOmniboxSuffix": {
+    "message": " in address bar to search"
+  },
+  "tipLink": {
+    "message": "Tip"
+  },
+  "statsLoading": {
+    "message": "Loading..."
+  },
+  "statsUngrouped": {
+    "message": "$COUNT$ ungrouped / $TOTAL$ total",
+    "placeholders": {
+      "COUNT": { "content": "$1" },
+      "TOTAL": { "content": "$2" }
+    }
+  },
+  "statsAllGrouped": {
+    "message": "All grouped \u2713 / $TOTAL$ total",
+    "placeholders": {
+      "TOTAL": { "content": "$1" }
+    }
+  },
+  "btnGrouping": {
+    "message": "Grouping..."
+  },
+  "btnDoneCount": {
+    "message": "\u2713 Grouped $COUNT$",
+    "placeholders": {
+      "COUNT": { "content": "$1" }
+    }
+  },
+  "btnAllGrouped": {
+    "message": "All Grouped"
+  },
+  "btnDoneCollapse": {
+    "message": "\u2713 Collapsed"
+  },
+  "btnDoneUngroup": {
+    "message": "\u2713 Ungrouped"
+  },
+  "confirmUngroup": {
+    "message": "Ungroup all tabs?"
+  },
+  "errorDisconnect": {
+    "message": "Disconnected, please reopen"
+  },
+  "windowCount": {
+    "message": "$WINS$ windows, $TABS$ tabs",
+    "placeholders": {
+      "WINS": { "content": "$1" },
+      "TABS": { "content": "$2" }
+    }
+  },
+  "groupOther": {
+    "message": "Other"
+  },
+  "omniboxHint": {
+    "message": "Search tabs: type keywords to filter"
+  },
+  "noTitle": {
+    "message": "Untitled"
+  },
+  "ruleDev": {
+    "message": "Dev"
+  },
+  "ruleAI": {
+    "message": "AI"
+  },
+  "ruleSocial": {
+    "message": "Social"
+  },
+  "ruleVideo": {
+    "message": "Video"
+  },
+  "ruleMail": {
+    "message": "Mail"
+  },
+  "ruleDocs": {
+    "message": "Docs"
+  },
+  "ruleShopping": {
+    "message": "Shopping"
+  },
+  "ruleReading": {
+    "message": "Reading"
+  },
+  "ruleBooks": {
+    "message": "Books"
+  },
+  "ruleNews": {
+    "message": "News"
+  },
+  "ruleDesign": {
+    "message": "Design"
+  },
+  "colorBlue": {
+    "message": "Blue"
+  },
+  "colorPurple": {
+    "message": "Purple"
+  },
+  "colorPink": {
+    "message": "Pink"
+  },
+  "colorRed": {
+    "message": "Red"
+  },
+  "colorCyan": {
+    "message": "Cyan"
+  },
+  "colorGreen": {
+    "message": "Green"
+  },
+  "colorOrange": {
+    "message": "Orange"
+  },
+  "colorYellow": {
+    "message": "Yellow"
+  },
+  "colorGrey": {
+    "message": "Grey"
+  },
+  "toggleOn": {
+    "message": "On"
+  },
+  "toggleOff": {
+    "message": "Off"
+  },
+  "themeToggle": {
+    "message": "Toggle theme"
+  },
+  "addDomain": {
+    "message": "Add domain"
+  },
+  "resetRule": {
+    "message": "Reset"
+  },
+  "confirmDeleteRule": {
+    "message": "Delete rule \"$NAME$\"?",
+    "placeholders": {
+      "NAME": { "content": "$1" }
+    }
+  },
+  "confirmResetRule": {
+    "message": "Reset \"$NAME$\" to default?",
+    "placeholders": {
+      "NAME": { "content": "$1" }
+    }
+  },
+  "confirmTap": {
+    "message": "Sure?"
+  },
+  "onboardingWelcome": {
+    "message": "Welcome to Tab Grouper!"
+  },
+  "onboardingPreview": {
+    "message": "Your $COUNT$ tabs \u2192 $GROUPS$ groups:",
+    "placeholders": {
+      "COUNT": { "content": "$1" },
+      "GROUPS": { "content": "$2" }
+    }
+  },
+  "onboardingCta": {
+    "message": "Organize Now"
+  },
+  "onboardingSkip": {
+    "message": "Maybe Later"
+  },
+  "onboardingDone": {
+    "message": "Done! $COUNT$ tabs \u2192 $GROUPS$ groups.",
+    "placeholders": {
+      "COUNT": { "content": "$1" },
+      "GROUPS": { "content": "$2" }
+    }
+  },
+  "onboardingTip1": {
+    "message": "New tabs will auto-group."
+  },
+  "onboardingGotIt": {
+    "message": "Got it"
+  },
+  "onboardingEmpty": {
+    "message": "Tab Grouper will auto-organize as you browse."
+  },
+  "hintTryIt": {
+    "message": "Try it!"
+  },
+  "chipMore": {
+    "message": "+$COUNT$ more",
+    "placeholders": {
+      "COUNT": { "content": "$1" }
+    }
+  },
+  "deleteRule": {
+    "message": "Delete"
+  },
+  "removeDomain": {
+    "message": "Remove"
+  },
+  "rulesEmpty": {
+    "message": "No rules yet. Add one below!"
+  },
+  "errorInvalidDomain": {
+    "message": "Invalid domain"
+  },
+  "dragToReorder": {
+    "message": "Drag to reorder"
+  },
+  "cmdGroupAllTabs": {
+    "message": "Group all tabs in current window"
+  }
+}

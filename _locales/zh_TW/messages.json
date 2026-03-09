@@ -1,0 +1,264 @@
+{
+  "extName": {
+    "message": "分頁整理器 - Tab Grouper"
+  },
+  "extDescription": {
+    "message": "自動分組、搜尋 Chrome 分頁"
+  },
+  "title": {
+    "message": "分頁整理器"
+  },
+  "btnGroup": {
+    "message": "整理全部分頁"
+  },
+  "btnGroupAllWindows": {
+    "message": "整理所有視窗"
+  },
+  "linkCollapse": {
+    "message": "收合群組"
+  },
+  "linkUngroup": {
+    "message": "解散群組"
+  },
+  "linkUngroupAllWindows": {
+    "message": "解散所有視窗"
+  },
+  "labelSettings": {
+    "message": "設定"
+  },
+  "toggleAuto": {
+    "message": "自動歸類新分頁"
+  },
+  "toggleCollapse": {
+    "message": "自動收合其他群組"
+  },
+  "toggleOther": {
+    "message": "未匹配歸入「其他」"
+  },
+  "labelRules": {
+    "message": "分組規則"
+  },
+  "placeholderDomain": {
+    "message": "例: example.com"
+  },
+  "placeholderName": {
+    "message": "群組名稱"
+  },
+  "btnAdd": {
+    "message": "新增"
+  },
+  "hintOmniboxPrefix": {
+    "message": "網址列輸入 "
+  },
+  "hintOmniboxSuffix": {
+    "message": " 搜尋分頁"
+  },
+  "tipLink": {
+    "message": "打賞"
+  },
+  "statsLoading": {
+    "message": "載入中..."
+  },
+  "statsUngrouped": {
+    "message": "$COUNT$ 個未分組 / 共 $TOTAL$ 個",
+    "placeholders": {
+      "COUNT": { "content": "$1" },
+      "TOTAL": { "content": "$2" }
+    }
+  },
+  "statsAllGrouped": {
+    "message": "全部已分組 \u2713 / 共 $TOTAL$ 個",
+    "placeholders": {
+      "TOTAL": { "content": "$1" }
+    }
+  },
+  "btnGrouping": {
+    "message": "整理中..."
+  },
+  "btnDoneCount": {
+    "message": "\u2713 已整理 $COUNT$ 個",
+    "placeholders": {
+      "COUNT": { "content": "$1" }
+    }
+  },
+  "btnAllGrouped": {
+    "message": "全部已分組"
+  },
+  "btnDoneCollapse": {
+    "message": "\u2713 已收合"
+  },
+  "btnDoneUngroup": {
+    "message": "\u2713 已解散"
+  },
+  "confirmUngroup": {
+    "message": "將解散所有群組，確定？"
+  },
+  "errorDisconnect": {
+    "message": "連線中斷，請重新開啟"
+  },
+  "windowCount": {
+    "message": "$WINS$ 個視窗，共 $TABS$ 個分頁",
+    "placeholders": {
+      "WINS": { "content": "$1" },
+      "TABS": { "content": "$2" }
+    }
+  },
+  "groupOther": {
+    "message": "其他"
+  },
+  "omniboxHint": {
+    "message": "搜尋分頁：輸入關鍵字篩選標題或網址"
+  },
+  "noTitle": {
+    "message": "無標題"
+  },
+  "ruleDev": {
+    "message": "開發"
+  },
+  "ruleAI": {
+    "message": "AI"
+  },
+  "ruleSocial": {
+    "message": "社群"
+  },
+  "ruleVideo": {
+    "message": "影音"
+  },
+  "ruleMail": {
+    "message": "信箱"
+  },
+  "ruleDocs": {
+    "message": "文件"
+  },
+  "ruleShopping": {
+    "message": "購物"
+  },
+  "ruleReading": {
+    "message": "閱讀"
+  },
+  "ruleBooks": {
+    "message": "書店"
+  },
+  "ruleNews": {
+    "message": "新聞"
+  },
+  "ruleDesign": {
+    "message": "設計"
+  },
+  "colorBlue": {
+    "message": "藍"
+  },
+  "colorPurple": {
+    "message": "紫"
+  },
+  "colorPink": {
+    "message": "粉"
+  },
+  "colorRed": {
+    "message": "紅"
+  },
+  "colorCyan": {
+    "message": "青"
+  },
+  "colorGreen": {
+    "message": "綠"
+  },
+  "colorOrange": {
+    "message": "橘"
+  },
+  "colorYellow": {
+    "message": "黃"
+  },
+  "colorGrey": {
+    "message": "灰"
+  },
+  "toggleOn": {
+    "message": "開"
+  },
+  "toggleOff": {
+    "message": "關"
+  },
+  "themeToggle": {
+    "message": "切換主題"
+  },
+  "addDomain": {
+    "message": "新增網域"
+  },
+  "resetRule": {
+    "message": "重置"
+  },
+  "confirmDeleteRule": {
+    "message": "刪除規則「$NAME$」？",
+    "placeholders": {
+      "NAME": { "content": "$1" }
+    }
+  },
+  "confirmResetRule": {
+    "message": "將「$NAME$」恢復為預設？",
+    "placeholders": {
+      "NAME": { "content": "$1" }
+    }
+  },
+  "confirmTap": {
+    "message": "確定？"
+  },
+  "onboardingWelcome": {
+    "message": "歡迎使用分頁整理器！"
+  },
+  "onboardingPreview": {
+    "message": "你的 $COUNT$ 個分頁可以整理成 $GROUPS$ 個群組：",
+    "placeholders": {
+      "COUNT": { "content": "$1" },
+      "GROUPS": { "content": "$2" }
+    }
+  },
+  "onboardingCta": {
+    "message": "立即整理"
+  },
+  "onboardingSkip": {
+    "message": "稍後再說"
+  },
+  "onboardingDone": {
+    "message": "完成！$COUNT$ 個分頁已整理成 $GROUPS$ 個群組。",
+    "placeholders": {
+      "COUNT": { "content": "$1" },
+      "GROUPS": { "content": "$2" }
+    }
+  },
+  "onboardingTip1": {
+    "message": "新分頁會自動歸類。"
+  },
+  "onboardingGotIt": {
+    "message": "知道了"
+  },
+  "onboardingEmpty": {
+    "message": "Tab Grouper 會在你瀏覽時自動整理分頁。"
+  },
+  "hintTryIt": {
+    "message": "試試看！"
+  },
+  "chipMore": {
+    "message": "+$COUNT$ 更多",
+    "placeholders": {
+      "COUNT": { "content": "$1" }
+    }
+  },
+  "deleteRule": {
+    "message": "刪除"
+  },
+  "removeDomain": {
+    "message": "移除"
+  },
+  "rulesEmpty": {
+    "message": "尚無規則，在下方新增！"
+  },
+  "errorInvalidDomain": {
+    "message": "無效的網域"
+  },
+  "dragToReorder": {
+    "message": "拖曳排序"
+  },
+  "cmdGroupAllTabs": {
+    "message": "整理目前視窗的所有分頁"
+  }
+}

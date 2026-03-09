@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+._*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Node (shouldn't exist, but just in case)
+node_modules/
+
+# Build artifacts
+*.zip
+*.crx
+*.pem
+
+# Logs
+*.log

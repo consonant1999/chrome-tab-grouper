@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Zone 1: Status + Primary Action -->
+    <header>
+      <h1 data-i18n="title"></h1>
+      <div class="header-right">
+        <p id="stats" class="stats" data-i18n="statsLoading" aria-live="polite"></p>
+        <button id="btn-theme" class="btn-theme">&#9684;</button>
+      </div>
+    </header>
+
+    <div id="global-stats" class="global-stats" hidden></div>
+
+    <button id="btn-group" class="btn btn-primary" data-i18n="btnGroup"></button>
+
+    <button id="btn-group-all-windows" class="btn btn-secondary-full" hidden data-i18n="btnGroupAllWindows"></button>
+
+    <div class="actions-row">
+      <button id="btn-collapse" class="link-action" data-i18n="linkCollapse"></button>
+      <span class="dot-separator"></span>
+      <button id="btn-ungroup" class="link-action" data-i18n="linkUngroup"></button>
+      <span id="ungroup-all-sep" class="dot-separator" hidden></span>
+      <button id="btn-ungroup-all-windows" class="link-action" hidden data-i18n="linkUngroupAllWindows"></button>
+    </div>
+
+    <div id="onboarding-banner" hidden></div>
+
+    <!-- Zone 3: Settings & Rules (collapsed) -->
+    <div class="section-divider"></div>
+
+    <button id="btn-settings-toggle" class="btn-expand" aria-expanded="true" aria-controls="settings-panel">
+      <span id="settings-arrow" class="expanded">&#9656;</span> <span data-i18n="labelSettings"></span>
+    </button>
+
+    <div id="settings-panel" class="settings-panel open">
+      <div class="panel-inner">
+        <label class="toggle">
+          <input type="checkbox" id="toggle-auto">
+          <span class="toggle-label" data-i18n="toggleAuto"></span>
+        </label>
+
+        <label class="toggle">
+          <input type="checkbox" id="toggle-collapse">
+          <span class="toggle-label" data-i18n="toggleCollapse"></span>
+        </label>
+
+        <label class="toggle">
+          <input type="checkbox" id="toggle-other">
+          <span class="toggle-label" data-i18n="toggleOther"></span>
+        </label>
+      </div>
+    </div>
+
+    <button id="btn-rules-toggle" class="btn-expand" aria-expanded="true" aria-controls="rules-panel">
+      <span id="rules-arrow" class="expanded">&#9656;</span> <span data-i18n="labelRules"></span> (<span id="rules-count">0</span>)
+    </button>
+
+    <div id="rules-panel" class="rules-panel open">
+      <div class="panel-inner">
+        <div id="rules-list"></div>
+        <div class="add-rule">
+          <input type="text" id="input-domain" data-i18n-placeholder="placeholderDomain">
+          <input type="text" id="input-name" data-i18n-placeholder="placeholderName">
+          <select id="input-color">
+            <option value="blue" data-i18n="colorBlue"></option>
+            <option value="purple" data-i18n="colorPurple"></option>
+            <option value="pink" data-i18n="colorPink"></option>
+            <option value="red" data-i18n="colorRed"></option>
+            <option value="cyan" data-i18n="colorCyan"></option>
+            <option value="green" data-i18n="colorGreen"></option>
+            <option value="orange" data-i18n="colorOrange"></option>
+            <option value="yellow" data-i18n="colorYellow"></option>
+            <option value="grey" data-i18n="colorGrey"></option>
+          </select>
+          <button id="btn-add-rule" class="btn btn-small" data-i18n="btnAdd"></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p class="hint" id="footer-hint"><span data-i18n="hintOmniboxPrefix"></span><kbd>tab</kbd><span data-i18n="hintOmniboxSuffix"></span><span id="hint-tooltip" class="hint-tooltip" hidden></span></p>
+      <div class="footer-right">
+        <span class="version" id="version"></span>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
